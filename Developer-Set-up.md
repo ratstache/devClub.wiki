@@ -1,5 +1,3 @@
-# Developer Set-up
-
 ### Forking the Repository
 
 To begin contributing to this project all you need to do is fork the repository to create your own copy of the repo on your personal github account. You can do this by clicking the fork button in the top right corner when viewing the project on github.
